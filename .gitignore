@@ -1,0 +1,14 @@
+# Data: downloaded from the HuggingFace mirror, never committed
+data/raw/
+data/processed/
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
